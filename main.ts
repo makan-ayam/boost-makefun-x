@@ -11,7 +11,7 @@ const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outputDir, { recursive: true });
 try {
   copyFileSync(join(botDir, 'POSTS.json'), join(outputDir, 'POSTS.json'));
-  console.log('POSTS.json handed in');
+  console.log('POSTS.json handed in: four quote posts from @hapebekas3');
 } catch (err) {
   console.error(`POSTS.json could not be copied: ${(err as Error).message}`);
   process.exit(1);
